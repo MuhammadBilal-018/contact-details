@@ -1,0 +1,64 @@
+<div class="container mt-4 d-flex justify-content-between">
+  <div class="row col-4">
+    <div class="d-flex justify-content-between align-items-center">
+      <mat-icon>dehaze</mat-icon>
+      <h4>Contacts</h4>
+      <div>
+        <mat-icon>navigate_before</mat-icon>
+        <mat-icon>navigate_next</mat-icon>
+      </div>
+    </div>
+    <mat-divider class="my-4"></mat-divider>
+    <div class="d-flex justify-content-between align-items-center">
+      <div class="d-flex flex-column">
+        <span class="text-muted">Search for a contact</span>
+        <span class="fw-bold">Name, email or phone number</span>
+      </div>
+      <div>
+        <mat-icon>search</mat-icon>
+      </div>
+    </div>
+    <div class="row">
+      @for (contact of contacts; track contact.id) {
+      <button
+        type="button"
+        class="d-flex justify-content-between align-items-center my-2 contact-item"
+        [class.active-contact]="selectedContact?.id === contact.id"
+        (click)="onContactClick(contact)"
+      >
+        <div class="d-flex align-items-center gap-2">
+
+          <img
+            mat-card-avatar
+            class="user-avatar"
+            [src]="contact?.avatar"
+            alt="avatar"
+          />
+        
+          <div class="d-flex flex-column">
+            <span class="fw-bold">
+              {{ contact?.firstName }} {{ contact?.lastName }}
+            </span>
+        
+            <span class="text-muted">
+              {{ contact?.role }}
+            </span>
+          </div>
+        
+        </div>
+        <div class="d-flex gap-2 text-muted">
+          <mat-icon>message</mat-icon>
+          <mat-icon>call</mat-icon>
+          <mat-icon>more_horiz</mat-icon>
+        </div>
+      </button>
+      }
+    </div>
+  </div>
+  <mat-divider [vertical]="true"></mat-divider>
+  <div class="row col-8">
+    @if (selectedContact) {
+    <app-contact-details [contact]="selectedContact"></app-contact-details>
+    }
+  </div>
+</div>

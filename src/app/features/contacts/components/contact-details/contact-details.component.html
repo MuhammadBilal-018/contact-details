@@ -1,0 +1,71 @@
+<div class="container-fluid">
+  <div class="d-flex align-items-start gap-3 mb-5">
+
+    <img
+      mat-card-avatar
+      class="user-avatar"
+      [src]="contact.avatar"
+      alt="avatar"
+    />
+
+    <div class="d-flex flex-column">
+      <span class="fw-bold fs-5">
+        {{ contact.firstName }} {{ contact.lastName }}
+      </span>
+
+      <span class="text-muted">
+        {{ contact.role }}
+      </span>
+      <div class="d-flex flex-row gap-2 justify-content-between align-items-center mt-2">
+        <button type="button" mat-flat-button class="bg-primary text-white">
+          <mat-icon matSuffix>message</mat-icon>
+          Message
+        </button>
+
+        <mat-icon class="text-muted">call</mat-icon>
+        <mat-icon class="text-muted">more_horiz</mat-icon>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-about">
+    <div class="row mb-4">
+      <div class="col-2 text-end text-muted">Bio</div>
+      <div class="col-10">
+        {{ contact.bio }}
+      </div>
+    </div>
+
+    <div class="row mb-4">
+      <div class="col-2 text-end text-muted">Email</div>
+      <div class="col-7 d-flex flex-column gap-2">
+        <span>{{ email?.primaryEmail }}</span>
+        <span>{{ email?.secondaryEmail }}</span>
+      </div>
+      <div class="col-3 text-end">
+        <span class="badge rounded-pill primary-badge px-3 py-2">Primary</span>
+      </div>
+    </div>
+
+    <div class="row mb-4">
+      <div class="col-2 text-end text-muted">Dial</div>
+      <div class="col-10">{{ email?.homeEmail }}</div>
+    </div>
+
+    <div class="row mb-4">
+      <div class="col-2 text-end text-muted">Meeting</div>
+      <div class="col-10">{{ contact.meeting }}</div>
+    </div>
+
+    <div class="row mb-4">
+      <div class="col-2 text-end text-muted">Phone</div>
+      <div class="col-7 d-flex flex-column gap-2">
+        <span>{{ contact.primaryPhone }}</span>
+        <span>{{ contact.secondaryPhone }}</span>
+      </div>
+      <div class="col-3 text-end">
+        <span class="badge rounded-pill primary-badge px-3 py-2">Primary</span>
+      </div>
+    </div>
+  </div>
+</div>

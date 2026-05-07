@@ -1,0 +1,8 @@
+{
+    "/api": {
+      "target": "https://6874fce5dd06792b9c963217.mockapi.io",
+      "secure": false,
+      "changeOrigin": true,
+      "logLevel": "debug"
+    }
+}

@@ -1,0 +1,104 @@
+.user-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 28px;
+  object-fit: cover;
+}
+
+.contact-details {
+  gap: 24px;
+  padding: 40px 64px;
+}
+
+.contact-info {
+  padding-top: 4px;
+}
+
+.contact-name {
+  color: #1d1b2f;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.contact-role {
+  color: #7b7f9e;
+  font-size: 15px;
+  margin-top: 6px;
+}
+
+.contact-actions {
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.message-button {
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 10px;
+  background-color: #6750d8;
+  color: #ffffff;
+  font-weight: 700;
+
+  mat-icon {
+    margin-right: 6px;
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #e3e5ef;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #5f6380;
+}
+
+.social-button {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: lowercase;
+}
+
+.contact-about {
+  max-width: 640px;
+  color: #1f2430;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.contact-about .text-muted {
+  color: #75799b !important;
+}
+
+.primary-badge {
+  background-color: #f0f1fb;
+  color: #5f6380;
+  font-weight: 700;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #e6e8f2;
+  border-radius: 10px;
+  color: #75799b;
+  font-weight: 700;
+  line-height: 1;
+
+  mat-icon {
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+  }
+}

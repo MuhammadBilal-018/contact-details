@@ -1,0 +1,20 @@
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 25%;
+    object-fit: cover;
+  }
+
+.contact-item {
+  width: 100%;
+  border: 0;
+  background-color: transparent;
+  cursor: pointer;
+  text-align: left;
+  padding: 10px;
+}
+
+.active-contact {
+  background-color: #f5f6ff;
+  border-radius: 12px;
+}
